@@ -16,7 +16,7 @@ Personal trainer and bodybuilding coach with 9 years of experience across Saudi 
 
 - Certified Personal Trainer (ISSAT, accredited by NASM)
 - First Aid trained
-- Bachelor's degree, Sudan University of Science and Technology
+- Diploma in Electrical Engineering, Sudan University of Science and Technology
 
 ## Currently
 
